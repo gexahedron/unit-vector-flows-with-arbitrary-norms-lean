@@ -1,0 +1,215 @@
+.github/workflows/verify.yml
+  s_df207f4cbeea95::t_d7c04169075ab7 38
+Challenge.lean
+  s_df207f4cbeea95::t_2ebebaeff1fa1b 24,140,222
+README.md
+  s_df207f4cbeea95::t_c7185dfa8c46e9 3,11-20,24,30,48-50,53,58
+Solution.lean
+  s_df207f4cbeea95::t_57517c34338d6a 3,7,92
+VectorFlows.lean
+  s_df207f4cbeea95::t_8eb9e115dfe0c2 3-9
+VectorFlows/Brass.lean
+  s_df207f4cbeea95::t_1aab923bcca793 3,20,163
+VectorFlows/BrassGeometry.lean
+  s_df207f4cbeea95::t_e189d30af6f219 3-4,25,204
+VectorFlows/BrassHexagon.lean
+  s_df207f4cbeea95::t_0d96f39acc296e 3-4,16,97
+VectorFlows/Card.lean
+  s_df207f4cbeea95::t_da12304925a68b 3-4,21,176
+VectorFlows/CardGrid.lean
+  s_df207f4cbeea95::t_530260d4c8cbfc 3-4,20,84
+VectorFlows/CardPlane.lean
+  s_df207f4cbeea95::t_75321d706fe5c6 20,67
+VectorFlows/Cheby.lean
+  s_df207f4cbeea95::t_0d7c61b5876178 3-6,19,37
+VectorFlows/ChebyBinary.lean
+  s_df207f4cbeea95::t_d15d0dd77af9e4 3-4,17,111
+VectorFlows/ChebyRound.lean
+  s_df207f4cbeea95::t_e72c4f38241924 3-4,20,111
+VectorFlows/Circular.lean
+  s_df207f4cbeea95::t_f652cdcfcb116a 3,17,154
+VectorFlows/CircularDrawing.lean
+  s_df207f4cbeea95::t_692d86c5659fa5 3,18,119
+VectorFlows/CircularGap.lean
+  s_df207f4cbeea95::t_2e08901e70019a 3,19,135
+VectorFlows/Core/Color.lean
+  s_df207f4cbeea95::t_554fe57dc1dc2e 5,10,13,170
+VectorFlows/Cubic.lean
+  s_df207f4cbeea95::t_594ed57fc31dee 3-4,17,89
+VectorFlows/CycleCovers/TJoin.lean
+  s_df207f4cbeea95::t_02ae5450f648f8 3,17,133
+VectorFlows/Degree.lean
+  s_df207f4cbeea95::t_975ad0a2bc1a89 3
+VectorFlows/Degree/Approx.lean
+  s_df207f4cbeea95::t_c350917cf6ce49 3
+VectorFlows/Degree/Boundary.lean
+  s_df207f4cbeea95::t_b3b9e01c35ef9e 3
+VectorFlows/Degree/Bridge.lean
+  s_df207f4cbeea95::t_d95cdf0d96be5c 3-4
+VectorFlows/Degree/Change.lean
+  s_df207f4cbeea95::t_4b10e955ce89c2 3
+VectorFlows/Degree/Construction.lean
+  s_df207f4cbeea95::t_5f2b6ddb909b1a 3-4
+VectorFlows/Degree/Count.lean
+  s_df207f4cbeea95::t_eaaf7d91e28bdc 3
+VectorFlows/Degree/Finite.lean
+  s_df207f4cbeea95::t_86bea62766624e 3
+VectorFlows/Degree/Flux.lean
+  s_df207f4cbeea95::t_d55fb7024b2921 3
+VectorFlows/Degree/Integral.lean
+  s_df207f4cbeea95::t_4408dcf85fa7bf 3-4
+VectorFlows/Degree/Linearization.lean
+  s_df207f4cbeea95::t_f1ee782d2e98a4 3
+VectorFlows/Degree/Local.lean
+  s_df207f4cbeea95::t_93b9ace50db7b6 3
+VectorFlows/Degree/Properties.lean
+  s_df207f4cbeea95::t_9de6ba8d30c33f 3-6
+VectorFlows/Degree/Pullback.lean
+  s_df207f4cbeea95::t_8b1ab5c20c937b 3
+VectorFlows/Degree/README.md
+  s_df207f4cbeea95::t_8dfb535eda5bc7 3,31
+VectorFlows/Degree/RegularZeros.lean
+  s_df207f4cbeea95::t_4c916397ea091a 3
+VectorFlows/Degree/Stability.lean
+  s_df207f4cbeea95::t_700308c7e65d7e 3
+VectorFlows/FourCover.lean
+  s_df207f4cbeea95::t_9f5147232d954b 3-4,16,84
+VectorFlows/FourCoverCore.lean
+  s_df207f4cbeea95::t_1bd105009fb898 3,17,115
+VectorFlows/Graph/Boundary.lean
+  s_df207f4cbeea95::t_4b7e9b95d5f9b7 3,9,69
+VectorFlows/Graph/FlowModel.lean
+  s_df207f4cbeea95::t_a944e8e1d13389 3,20
+VectorFlows/Graph/LoopMultigraph.lean
+  s_df207f4cbeea95::t_525f8c616d2b37 3-4,21,248,331
+VectorFlows/Graph/Model.lean
+  s_df207f4cbeea95::t_303bdaa7d9147c 13,16,18,29,116
+VectorFlows/Graph/Petersen.lean
+  s_df207f4cbeea95::t_b6fffe042558bf 3,8,17
+VectorFlows/Incidence.lean
+  s_df207f4cbeea95::t_97bf97b47e1741 3,9,28
+VectorFlows/Petersen.lean
+  s_df207f4cbeea95::t_08af03f6eb378d 3-6,18,57
+VectorFlows/Petty.lean
+  s_df207f4cbeea95::t_02ca8ceabb78f7 3,22,260
+VectorFlows/Plane.lean
+  s_df207f4cbeea95::t_e5e887b41cefc2 3-8,22,70
+VectorFlows/SixFlow/Basic.lean
+  s_df207f4cbeea95::t_092509b62480d4 3-4,22,25,191
+VectorFlows/SixFlow/Closure.lean
+  s_df207f4cbeea95::t_466a8b5a071ae0 3-4,32,35,220
+VectorFlows/SixFlow/Cuts.lean
+  s_df207f4cbeea95::t_f5f301781fedd4 3,22,25,192
+VectorFlows/SixFlow/Hoffman.lean
+  s_df207f4cbeea95::t_db7d1802ac7a77 3,25,28,234
+VectorFlows/SixFlow/Seymour.lean
+  s_df207f4cbeea95::t_8e8df006eb19bb 3-4,27,30,314
+VectorFlows/SixFlow/SeymourLemma.lean
+  s_df207f4cbeea95::t_089d54b3bc3640 3,29,32,527
+VectorFlows/SixFlow/Thomassen.lean
+  s_df207f4cbeea95::t_5abd7c70d78f5c 3,23,26,74
+VectorFlows/SixFlow/Tutte.lean
+  s_df207f4cbeea95::t_54b9a213bbedfd 3,26,29,172
+VectorFlows/Span.lean
+  s_df207f4cbeea95::t_fd163ebe4ed393 3,19,82
+VectorFlows/Strict.lean
+  s_df207f4cbeea95::t_620dcfc67b78b3 3-5,19,125
+VectorFlows/StrictGeometry.lean
+  s_df207f4cbeea95::t_b24039bdd8d1af 3,20,197
+VectorFlows/Uniform.lean
+  s_df207f4cbeea95::t_e27fe092ed87bd 3-5,20,223
+VectorFlows/UnitFlows/Basic.lean
+  s_df207f4cbeea95::t_ac3c1afc1e3afa 18,42
+VectorFlows/UnitFlows/Boundary.lean
+  s_df207f4cbeea95::t_face5bada03925 3,19,256
+VectorFlows/UnitFlows/Bounds.lean
+  s_df207f4cbeea95::t_9794d63e514ab4 3,10,49
+VectorFlows/UnitFlows/Chains.lean
+  s_df207f4cbeea95::t_999534ec6c2492 3,19,189
+VectorFlows/UnitFlows/Cob.lean
+  s_df207f4cbeea95::t_edbe12894fcbb2 18,78
+VectorFlows/UnitFlows/Cochain.lean
+  s_df207f4cbeea95::t_55783a3a400125 3,18,310
+VectorFlows/UnitFlows/Collar.lean
+  s_df207f4cbeea95::t_6571b868f4c1df 3-4,11,40
+VectorFlows/UnitFlows/Compactness.lean
+  s_df207f4cbeea95::t_802cd41b1a2d0d 3,19,124
+VectorFlows/UnitFlows/Config.lean
+  s_df207f4cbeea95::t_395196c9f4b126 3-7,21,58
+VectorFlows/UnitFlows/CyclicZero.lean
+  s_df207f4cbeea95::t_4ff4283e4913d0 3-5,19,65
+VectorFlows/UnitFlows/Existence.lean
+  s_df207f4cbeea95::t_3cc24facfbb502 3-5,17,42
+VectorFlows/UnitFlows/Extension.lean
+  s_df207f4cbeea95::t_6ed18419ea56eb 3-7,24,120
+VectorFlows/UnitFlows/Extract.lean
+  s_df207f4cbeea95::t_63b800d8eef247 3-4,17,68
+VectorFlows/UnitFlows/Fine.lean
+  s_df207f4cbeea95::t_33000785587a4b 3,15,47
+VectorFlows/UnitFlows/Fixed.lean
+  s_df207f4cbeea95::t_c40fdf0f1b0e50 3,16,57
+VectorFlows/UnitFlows/Frame.lean
+  s_df207f4cbeea95::t_bca120f2ab1ed6 3,20,152
+VectorFlows/UnitFlows/Gauge.lean
+  s_df207f4cbeea95::t_7a24e338e798c9 3,19,75
+VectorFlows/UnitFlows/Geometry.lean
+  s_df207f4cbeea95::t_5ba07abb68decd 3-4,20,223
+VectorFlows/UnitFlows/Graph.lean
+  s_df207f4cbeea95::t_02ab09955b3aad 3-4,19,104
+VectorFlows/UnitFlows/Homotopy.lean
+  s_df207f4cbeea95::t_874523cd1a8b2d 3,17,88
+VectorFlows/UnitFlows/Labels.lean
+  s_df207f4cbeea95::t_24f962383010bf 3-4,24,453
+VectorFlows/UnitFlows/Numbered.lean
+  s_df207f4cbeea95::t_2f946ab913bacf 3-4,10,47
+VectorFlows/UnitFlows/Obstruction.lean
+  s_df207f4cbeea95::t_0391bdbeaca68c 3-5,17,99
+VectorFlows/UnitFlows/Polygon.lean
+  s_df207f4cbeea95::t_aa1b88701828f3 3,21,102
+VectorFlows/UnitFlows/README.md
+  s_df207f4cbeea95::t_89921d850c9c16 3,10,12-14,42
+VectorFlows/UnitFlows/Roots.lean
+  s_df207f4cbeea95::t_b37347a2f8f62a 13,81
+VectorFlows/UnitFlows/Space.lean
+  s_df207f4cbeea95::t_6b8967ae68649a 3,8,34
+VectorFlows/UnitFlows/Spokes.lean
+  s_df207f4cbeea95::t_4540b46c5eb3f3 16,59
+VectorFlows/UnitFlows/Square.lean
+  s_df207f4cbeea95::t_72136beec835f4 3-7,22,173
+VectorFlows/UnitFlows/Subdivision.lean
+  s_df207f4cbeea95::t_39697ae2d404dd 3,24,311
+VectorFlows/UnitFlows/Target.lean
+  s_df207f4cbeea95::t_814049ae035aad 3,9,22
+VectorFlows/UnitFlows/Test.lean
+  s_df207f4cbeea95::t_0bf8f19e2ac569 3,17,66
+checks/Axioms.lean
+  s_df207f4cbeea95::t_4a07013fb5d9b3 6,9,12,15,18,21,24,27,30,33,36,39,42,45,48,51,54,57,60,63
+checks/Degree.lean
+  s_df207f4cbeea95::t_ad0e739a7c6806 3
+checks/compare.sh
+  s_df207f4cbeea95::t_4fb64189b3d34a 22
+checks/sources.py
+  s_df207f4cbeea95::t_9f58ad0bab2bc9 32-33,38,41
+comparator.json
+  s_df207f4cbeea95::t_649da501d089c3 5-14
+formalization.yaml
+  s_df207f4cbeea95::t_eb24a44e8d5ae5 28,34
+lakefile.toml
+  s_df207f4cbeea95::t_7573518b93cc15 3,11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3e269619e179e79c459f0a13511a8e7b228a254f",
+  "prompts": {},
+  "sessions": {
+    "s_df207f4cbeea95": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c71a-8c57-71b1-9d1c-8995e7c40e77",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gexahedron <3427698+gexahedron@users.noreply.github.com>"
+    }
+  }
+}
