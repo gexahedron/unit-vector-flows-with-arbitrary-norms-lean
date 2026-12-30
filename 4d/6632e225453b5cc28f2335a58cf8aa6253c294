@@ -1,0 +1,21 @@
+.github/workflows/verify.yml
+  s_df207f4cbeea95::t_48c64788402521 20-23,27-28
+checks/compare.sh
+  s_df207f4cbeea95::t_4148d0cda051cc 20-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4d6632e225453b5cc28f2335a58cf8aa6253c294",
+  "prompts": {},
+  "sessions": {
+    "s_df207f4cbeea95": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c71a-8c57-71b1-9d1c-8995e7c40e77",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gexahedron <3427698+gexahedron@users.noreply.github.com>"
+    }
+  }
+}
