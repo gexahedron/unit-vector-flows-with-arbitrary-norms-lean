@@ -31,12 +31,6 @@ related_formalizations:
       The graph model, integral circulations, Tutte lifting, Seymour
       six-flow proof and Thomassen decomposition are included here.
       The translation to a separate graph library is omitted.
-  - id: "VectorFlows.UnitFlows"
-    relationship: adapts
-    note: >-
-      The previous proof supplied a containing plane for the spoke values.
-      The current development proves that their span has dimension exactly two.
-      The full cyclic proof is included in this repository.
 status:
   scope: >-
     Ten statements cover the main results of Sections 2–5. The two
@@ -66,6 +60,8 @@ fidelity:
     exceptional directions directly. The Petersen proof retains the norm
     deformation, cyclic symmetry and compactness argument, using a count
     of oriented edges modulo five in place of the Brouwer degree calculation.
+    The earlier Petersen proof gave coplanarity of the five spoke values.
+    The added span argument proves that they span exactly two dimensions.
     The separate degree library proves D1 through D4 in real coordinate
     spaces. The graph comparison is independent of it.
 review:
