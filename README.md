@@ -1,6 +1,6 @@
 # Vector Flows with Arbitrary Norms
 
-This Lean 4.37.1 project formalises the main results of Sections 2–5 of the manuscript *Vector Flows with Arbitrary Norms* (v4). The [Challenge](Challenge.lean) gives the statements using only Mathlib. The [Solution](Solution.lean) proves the same ten declarations from the [library](GraphPuzzles.lean).
+This Lean 4.37.1 project formalises the main results of the manuscript *Vector Flows with Arbitrary Norms*. The [Challenge](Challenge.lean) gives the statements using only Mathlib. The [Solution](Solution.lean) proves the same ten declarations from the [library](GraphPuzzles.lean).
 
 A flow assigns a vector to each directed edge so that at every vertex the sum of incoming values equals the sum of outgoing values. A **unit flow** has all its values on the unit sphere of the chosen norm. The graph model allows parallel edges and counts each end of an edge separately. Reversing an edge negates its value. This lets us keep a fixed orientation throughout.
 
