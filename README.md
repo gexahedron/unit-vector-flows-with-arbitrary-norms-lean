@@ -55,6 +55,6 @@ The script uses the toolchain's Comparator and registers NanoDa and con-ron in a
 
 ## Provenance
 
-Nikolay Ulyanov maintains this formalisation. The graph and integer-flow modules come from [graph-puzzles-lean](https://github.com/gexahedron/graph-puzzles-lean/tree/a0fe8138724fb398b312110ec98941b4f9c9bf98/GraphPuzzles). The Petersen modules come from the earlier local Lean project *Unit vector flows on the Petersen graph*. The repository includes all required proof sources and depends only on the pinned Mathlib package and its dependencies. OpenAI Codex agents adapted the earlier development, wrote the new proofs and prepared the comparison.
+Nikolay Ulyanov maintains this formalisation. The graph and integer-flow modules come from [graph-puzzles-lean](https://github.com/gexahedron/graph-puzzles-lean/tree/a0fe8138724fb398b312110ec98941b4f9c9bf98/GraphPuzzles). The repository includes all required proof sources and depends only on the pinned Mathlib package and its dependencies. OpenAI Codex agents adapted the earlier development, wrote the new proofs and prepared the comparison.
 
 [Apache License 2.0](LICENSE)

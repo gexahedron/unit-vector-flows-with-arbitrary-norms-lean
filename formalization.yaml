@@ -31,7 +31,7 @@ related_formalizations:
       The graph model, integral circulations, Tutte lifting, Seymour
       six-flow proof and Thomassen decomposition are included here.
       The translation to a separate graph library is omitted.
-  - id: "GraphPuzzles.UnitFlows, local Lean development of Unit vector flows on the Petersen graph"
+  - id: "GraphPuzzles.UnitFlows"
     relationship: adapts
     note: >-
       The previous proof supplied a containing plane for the spoke values.
