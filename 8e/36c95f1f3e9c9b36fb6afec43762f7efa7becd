@@ -1,0 +1,19 @@
+formalization.yaml
+  s_df207f4cbeea95::t_b44c3b317434b3 63-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8e36c95f1f3e9c9b36fb6afec43762f7efa7becd",
+  "prompts": {},
+  "sessions": {
+    "s_df207f4cbeea95": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c71a-8c57-71b1-9d1c-8995e7c40e77",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gexahedron <3427698+gexahedron@users.noreply.github.com>"
+    }
+  }
+}
