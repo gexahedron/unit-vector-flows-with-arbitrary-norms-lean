@@ -1,0 +1,89 @@
+.github/workflows/verify.yml
+  s_df207f4cbeea95::t_7acd8ef12632ca 38,40
+GraphPuzzles/Degree.lean
+  s_df207f4cbeea95::t_7817f9fce752fc 1-3
+GraphPuzzles/Degree/Approx.lean
+  s_df207f4cbeea95::t_a1865afeb1bb5c 1-89
+GraphPuzzles/Degree/Basic.lean
+  s_df207f4cbeea95::t_d2804c85075ecd 3-5,9-10,12-15,17,19,21,23-55
+GraphPuzzles/Degree/Boundary.lean
+  s_df207f4cbeea95::t_dc2acb2024455d 1-70
+GraphPuzzles/Degree/Bridge.lean
+  s_df207f4cbeea95::t_28a04bf966829c 1-96
+GraphPuzzles/Degree/Change.lean
+  s_df207f4cbeea95::t_c4751990c9f74c 1-110
+GraphPuzzles/Degree/Construction.lean
+  s_df207f4cbeea95::t_6db22197c44683 1-80
+GraphPuzzles/Degree/Count.lean
+  s_df207f4cbeea95::t_445c6a93a0aeae 1-147
+GraphPuzzles/Degree/Finite.lean
+  s_df207f4cbeea95::t_fa1d10c2f76f75 1-77
+GraphPuzzles/Degree/Flux.lean
+  s_df207f4cbeea95::t_5e85a6020e209a 1-133
+GraphPuzzles/Degree/Integral.lean
+  s_df207f4cbeea95::t_81baba04c99bda 1-92
+GraphPuzzles/Degree/Linearization.lean
+  s_df207f4cbeea95::t_deb2b92fcec077 1-157
+GraphPuzzles/Degree/Local.lean
+  s_df207f4cbeea95::t_896e87ef5d4260 1-76
+GraphPuzzles/Degree/Properties.lean
+  s_df207f4cbeea95::t_ae2f6e45857ac9 1-111
+GraphPuzzles/Degree/Pullback.lean
+  s_df207f4cbeea95::t_d10134820a83f1 1-117
+GraphPuzzles/Degree/README.md
+  s_df207f4cbeea95::t_50d3fa9575b6fc 1-35
+GraphPuzzles/Degree/RegularZeros.lean
+  s_df207f4cbeea95::t_f3b2ab88cbf91c 1-71
+GraphPuzzles/Degree/Stability.lean
+  s_df207f4cbeea95::t_14800f54710b51 1-78
+GraphPuzzles/Graph/FlowModel.lean
+  s_df207f4cbeea95::t_52d47e6abf4b42 3-4,7-8,12-13,15-48,88-117
+GraphPuzzles/SixFlow/Basic.lean
+  s_df207f4cbeea95::t_c50f372810208e 3,14,17
+GraphPuzzles/SixFlow/Seymour.lean
+  s_df207f4cbeea95::t_29a3df953bbc15 4
+GraphPuzzles/VectorFlows/BrassGeometry.lean
+  s_df207f4cbeea95::t_612c34ed86eed8 3
+GraphPuzzles/VectorFlows/CardGrid.lean
+  s_df207f4cbeea95::t_460b2b8a6f4a17 3
+GraphPuzzles/VectorFlows/ChebyRound.lean
+  s_df207f4cbeea95::t_9140da56eff3ef 3
+GraphPuzzles/VectorFlows/CircularDrawing.lean
+  s_df207f4cbeea95::t_cf988761c57319 3
+GraphPuzzles/VectorFlows/CircularGap.lean
+  s_df207f4cbeea95::t_bb83a62879f918 3
+GraphPuzzles/VectorFlows/FourCover.lean
+  s_df207f4cbeea95::t_9b8b3926c18914 3
+GraphPuzzles/VectorFlows/Incidence.lean
+  s_df207f4cbeea95::t_28c2dab4674d3b 3
+GraphPuzzles/VectorFlows/Petersen.lean
+  s_df207f4cbeea95::t_a41628e71ef9d7 6
+GraphPuzzles/VectorFlows/StrictGeometry.lean
+  s_df207f4cbeea95::t_5215ef695733c1 3
+GraphPuzzles/VectorFlows/Uniform.lean
+  s_df207f4cbeea95::t_42a1ef55c3b308 3
+README.md
+  s_df207f4cbeea95::t_40015d4e76d7a1 22-25,30,32,48
+checks/Degree.lean
+  s_df207f4cbeea95::t_0e8fc29f6474c1 1-63
+checks/sources.py
+  s_df207f4cbeea95::t_fbb04f3e77d63a 37-41
+formalization.yaml
+  s_df207f4cbeea95::t_e48359163ee261 69-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3eff28242c299355c3eb22c4a56d6fedcd8c59af",
+  "prompts": {},
+  "sessions": {
+    "s_df207f4cbeea95": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c71a-8c57-71b1-9d1c-8995e7c40e77",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gexahedron <3427698+gexahedron@users.noreply.github.com>"
+    }
+  }
+}
