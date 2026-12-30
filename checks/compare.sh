@@ -17,5 +17,9 @@ config["external_kernels"] = {"nanoda": [str(bin_dir / "nanoda_bin")],
                               "con-ron": [str(bin_dir / "con-ron")]}
 print(json.dumps(config))
 PY
-lake exe cache get
+# Only download the transitive closure of the Mathlib imports used here.
+mapfile -t imports < <(awk '/^(public )?import Mathlib[.]/ {print $NF}' \
+  Challenge.lean Solution.lean GraphPuzzles/*/*.lean | sort -u)
+test "${#imports[@]}" -gt 0
+lake exe cache get "${imports[@]}"
 lake comparator --config "$config"
