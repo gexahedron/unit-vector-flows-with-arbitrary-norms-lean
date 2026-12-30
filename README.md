@@ -19,12 +19,17 @@ A flow assigns a vector to each directed edge so that at every vertex the sum of
 | Corollary 4.4 | Every graph with a nowhere-zero four-flow, in particular every three-edge-colourable cubic graph, admits a unit flow for every norm in dimension at least three. | [FourCoverCore](GraphPuzzles/VectorFlows/FourCoverCore.lean) · [ChebyBinary](GraphPuzzles/VectorFlows/ChebyBinary.lean) |
 | Theorem 5.1 | For every norm on real three-space the Petersen graph admits a unit flow whose five spokes span a plane. | [Petersen](GraphPuzzles/VectorFlows/Petersen.lean) · [proof guide](GraphPuzzles/UnitFlows/README.md) |
 
+## Brouwer degree
+
+The separate [degree library](GraphPuzzles/Degree/README.md) proves all four properties D1–D4 used in Section 5 for bounded open sets in real coordinate space. It also proves vanishing under a reflection and the contribution of a single nonsingular zero. Import `GraphPuzzles.Degree` to use these results. The Petersen proof and the ten comparison statements are independent of this library.
+
 ## Checking the statements
 
 ```sh
 lake exe cache get
-lake --wfail build Solution
+lake --wfail build Solution GraphPuzzles.Degree
 lake env lean checks/Axioms.lean
+lake env lean checks/Degree.lean
 python3 checks/sources.py
 ```
 
@@ -40,7 +45,7 @@ The script uses the toolchain's Comparator and registers NanoDa and con-ron in a
 
 ## Proof choices and scope
 
-* [The graph definitions](GraphPuzzles/VectorFlows/Basic.lean) allow disconnected graphs, loops and empty graphs. For the upper bounds we exhibit a feasible flow. For the circular number we prove that 7/2 is the least feasible value. For the minimum in Theorem 4.3 we use extended cardinality, so infinite sets are included. A square plane is given by two vectors whose linear combinations have the maximum norm in those coordinates.
+* [The graph definitions](GraphPuzzles/Graph/FlowModel.lean) allow disconnected graphs, loops and empty graphs. For the upper bounds we exhibit a feasible flow. For the circular number we prove that 7/2 is the least feasible value. For the minimum in Theorem 4.3 we use extended cardinality, so infinite sets are included. A square plane is given by two vectors whose linear combinations have the maximum norm in those coordinates.
 * [The integer flow results](GraphPuzzles/SixFlow) include the needed part of Thomassen’s decomposition (Lemma 2.3), Tutte’s lifting theorem and Seymour’s six-flow theorem (Lemma 2.4). Lemmas 2.2 and 2.5 supply an equilateral triangle and the ten possible combinations up to sign.
 * [The circle argument](GraphPuzzles/VectorFlows/Brass.lean) proves the colouring needed in Lemma 3.3 by following the unit hexagons meeting at exceptional directions. It uses the geometry of long supporting segments in Brass’s argument. At a cubic vertex the three outward values have the same colour. [Integral rounding](GraphPuzzles/VectorFlows/ChebyRound.lean) for the square case follows from Hoffman’s circulation theorem. For Corollary 3.4, Proposition 3.1 in the maximum-norm plane and the square case of Theorem 3.2 give the needed colouring of a cubic bipartite graph.
 * Corollary 3.6 uses the orientation and values in the figure. The proof stores twice these values as integers and divides by two once. A straight-line drawing is verified by signed areas. Strict convexity and compactness give the final assertion for ℓᵖ.

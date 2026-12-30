@@ -3,7 +3,7 @@ module
 public import GraphPuzzles.UnitFlows.Existence
 public import GraphPuzzles.UnitFlows.Numbered
 public import GraphPuzzles.UnitFlows.Spokes
-public import GraphPuzzles.VectorFlows.Basic
+public import GraphPuzzles.SixFlow.Basic
 
 @[expose] public section
 

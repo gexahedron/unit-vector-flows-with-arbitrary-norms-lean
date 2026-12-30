@@ -1,6 +1,6 @@
 module
 
-public import GraphPuzzles.VectorFlows.Basic
+public import GraphPuzzles.SixFlow.Basic
 public import Mathlib.Analysis.Convex.Segment
 public import Mathlib.Data.Fin.VecNotation
 public import Mathlib.Tactic.Ring
@@ -18,25 +18,6 @@ the other edge. A determinant calculation proves this in the real plane.
 namespace GraphPuzzles.VectorFlows
 
 variable {V E : Type*} [Fintype V] [Fintype E]
-
-/-- No loops or parallel edges. -/
-def IsSimpleGraph (G : LoopMultigraph V E) : Prop :=
-  (∀ e, G.endAt e 0 ≠ G.endAt e 1) ∧
-  ∀ e f, (G.endAt e 0 = G.endAt f 0 ∧ G.endAt e 1 = G.endAt f 1) ∨
-    (G.endAt e 0 = G.endAt f 1 ∧ G.endAt e 1 = G.endAt f 0) → e = f
-
-/-- A straight-line plane drawing with distinct vertices and disjoint edge interiors. -/
-def HasPlaneDrawing (G : LoopMultigraph V E) : Prop :=
-  ∃ p : V → ℝ × ℝ, Function.Injective p ∧
-    (∀ e v, p v ∉ openSegment ℝ (p (G.endAt e 0)) (p (G.endAt e 1))) ∧
-    ∀ e f, e ≠ f → Disjoint (openSegment ℝ (p (G.endAt e 0)) (p (G.endAt e 1)))
-      (openSegment ℝ (p (G.endAt f 0)) (p (G.endAt f 1)))
-
-/-- The vertex order is a, b, c, d, e, f, x, y, z, w. We use the orientation in the figure. -/
-def counterGraph : LoopMultigraph (Fin 10) (Fin 17) :=
-  ⟨![![0,1], ![0,6], ![8,0], ![6,1], ![1,8],
-     ![2,3], ![2,7], ![9,2], ![7,3], ![3,9],
-     ![7,6], ![6,4], ![4,7], ![8,9], ![5,8], ![9,5], ![5,4]]⟩
 
 set_option maxHeartbeats 1000000 in
 theorem counter_simple : IsSimpleGraph counterGraph := by

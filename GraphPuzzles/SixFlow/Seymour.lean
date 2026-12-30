@@ -1,7 +1,7 @@
 module
 
 public import GraphPuzzles.SixFlow.SeymourLemma
-public import GraphPuzzles.Graph.Bridgeless
+public import GraphPuzzles.Graph.FlowModel
 
 @[expose] public section
 

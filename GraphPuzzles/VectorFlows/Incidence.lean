@@ -1,6 +1,6 @@
 module
 
-public import GraphPuzzles.VectorFlows.Basic
+public import GraphPuzzles.SixFlow.Basic
 
 @[expose] public section
 

@@ -18,11 +18,6 @@ namespace GraphPuzzles.VectorFlows
 
 open SixFlow
 
-/-- A negative value reverses the reference direction of the edge. -/
-def HasCircularFlow {V E : Type*} [Fintype V] [Fintype E] [DecidableEq V]
-    (G : LoopMultigraph V E) (r : ℝ) : Prop :=
-  2 ≤ r ∧ ∃ f : E → ℝ, IsFlow G f ∧ ∀ e, 1 ≤ |f e| ∧ |f e| ≤ r - 1
-
 namespace Circular
 
 /-- Twice the flow drawn in the figure. -/

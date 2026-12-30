@@ -1,6 +1,6 @@
 module
 
-public import GraphPuzzles.VectorFlows.Basic
+public import GraphPuzzles.SixFlow.Basic
 public import GraphPuzzles.SixFlow.Tutte
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.LinearAlgebra.Dimension.Constructions

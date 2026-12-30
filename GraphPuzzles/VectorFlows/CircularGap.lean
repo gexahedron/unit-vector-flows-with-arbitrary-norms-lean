@@ -1,6 +1,6 @@
 module
 
-public import GraphPuzzles.VectorFlows.Basic
+public import GraphPuzzles.SixFlow.Basic
 public import Mathlib.Analysis.Convex.SpecificFunctions.Basic
 public import Mathlib.Analysis.Normed.Lp.PiLp
 public import Mathlib.Analysis.Normed.Module.FiniteDimension

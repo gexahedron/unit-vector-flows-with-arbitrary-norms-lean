@@ -66,7 +66,8 @@ fidelity:
     exceptional directions directly. The Petersen proof retains the norm
     deformation, cyclic symmetry and compactness argument, using a count
     of oriented edges modulo five in place of the Brouwer degree calculation.
-    No auxiliary theorem on Brouwer degree is assumed.
+    The separate degree library proves D1 through D4 in real coordinate
+    spaces. The graph comparison is independent of it.
 review:
   status: agent-reviewed
   notes: >-

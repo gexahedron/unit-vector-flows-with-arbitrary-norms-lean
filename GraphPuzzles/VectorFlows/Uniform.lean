@@ -1,6 +1,6 @@
 module
 
-public import GraphPuzzles.VectorFlows.Basic
+public import GraphPuzzles.SixFlow.Basic
 public import GraphPuzzles.SixFlow.Seymour
 public import GraphPuzzles.SixFlow.Thomassen
 public import Mathlib.LinearAlgebra.Dimension.DivisionRing

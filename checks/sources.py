@@ -34,3 +34,8 @@ for path in ("Challenge.lean", "Solution.lean"):
             re.findall(r"^theorem (\w+)", body, re.M)] == names
 assert re.findall(r"^#print axioms (\S+)", Path("checks/Axioms.lean").read_text(), re.M) == names
 print(f"Verified the source layout and {len(names)} comparison targets")
+
+# Keep the independent challenge and the solution's flow definitions aligned.
+model = Path("GraphPuzzles/Graph/FlowModel.lean").read_text()
+definitions = model[model.index("/-- The ends of every edge"):].strip()
+assert definitions in Path("Challenge.lean").read_text()

@@ -35,5 +35,6 @@ jobs:
         run: bash checks/compare.sh
       - name: Check the exact axiom lists
         run: |
-          lake --wfail build Solution
+          lake --wfail build Solution GraphPuzzles.Degree
           lake env lean checks/Axioms.lean
+          lake env lean checks/Degree.lean

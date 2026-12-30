@@ -1,6 +1,6 @@
 module
 
-public import GraphPuzzles.Graph.Bridgeless
+public import GraphPuzzles.Graph.FlowModel
 public import GraphPuzzles.Graph.LoopMultigraph
 public import Mathlib.Algebra.BigOperators.Ring.Finset
 public import Mathlib.Data.ZMod.Basic
@@ -11,10 +11,10 @@ public import Mathlib.Tactic.FinCases
 @[expose] public section
 
 /-!
-# Flows on endpoint multigraphs
+# Flows on labelled multigraphs
 
 We fix the reference orientation `endAt e 0 → endAt e 1`. The divergence of a function on
-the edges is the outflow minus the inflow; a loop contributes zero. A flow is a function of
+the edges is the outflow minus the inflow. A loop contributes zero. A flow is a function of
 divergence zero. This file contains the linear algebra of divergences, the cut-sum identity,
 and the parity of the support of an integer function.
 -/
@@ -29,14 +29,6 @@ variable {V E : Type*} [Fintype V] [Fintype E] [DecidableEq V]
 section Divergence
 
 variable (G : LoopMultigraph V E)
-
-/-- The divergence (outflow minus inflow) of an edge function at a vertex, for the reference
-orientation `endAt e 0 → endAt e 1`. -/
-def div {A : Type*} [AddCommGroup A] (f : E → A) (v : V) : A :=
-  (∑ e, if G.endAt e 0 = v then f e else 0) - ∑ e, if G.endAt e 1 = v then f e else 0
-
-/-- A flow is an edge function of divergence zero at every vertex. -/
-def IsFlow {A : Type*} [AddCommGroup A] (f : E → A) : Prop := ∀ v, div G f v = 0
 
 variable {G}
 variable {A : Type*} [AddCommGroup A]

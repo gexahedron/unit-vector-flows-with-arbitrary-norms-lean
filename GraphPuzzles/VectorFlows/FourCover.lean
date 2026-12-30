@@ -1,6 +1,6 @@
 module
 
-public import GraphPuzzles.VectorFlows.Basic
+public import GraphPuzzles.SixFlow.Basic
 public import GraphPuzzles.VectorFlows.FourCoverCore
 
 @[expose] public section
@@ -19,10 +19,6 @@ open SixFlow
 
 variable {V E X : Type*} [Fintype V] [Fintype E] [DecidableEq V]
 variable {G : LoopMultigraph V E} [NormedAddCommGroup X] {S : Set X}
-
-/-- Label the triangle cyclically, followed by its three edges to vertex 3. -/
-def k4 : LoopMultigraph (Fin 4) (Fin 6) :=
-  ⟨![![0, 1], ![1, 2], ![2, 0], ![0, 3], ![1, 3], ![2, 3]]⟩
 
 theorem k4_four_flow : HasIntegerFlow k4 4 := by
   refine ⟨![1, 2, 3, 2, -1, -1], ?_⟩
