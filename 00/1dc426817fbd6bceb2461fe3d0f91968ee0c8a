@@ -1,0 +1,199 @@
+.github/workflows/verify.yml
+  s_df207f4cbeea95::t_c5370c7b438c93 1-33
+.gitignore
+  s_c6b7729232ef33::t_78c6cae728e23a 1-4
+Challenge.lean
+  s_df207f4cbeea95::t_3ca3f1e6e02329 1-225
+GraphPuzzles.lean
+  s_df207f4cbeea95::t_518e9f3b6f705c 1-9
+GraphPuzzles/Core/Color.lean
+  s_df207f4cbeea95::t_c7f55a16efa9ea 1-173
+GraphPuzzles/Core/Tactics.lean
+  s_df207f4cbeea95::t_486be16930230b 1-17
+GraphPuzzles/CycleCovers/TJoin.lean
+  s_df207f4cbeea95::t_6b6278739e7d4a 1-133
+GraphPuzzles/Graph/Boundary.lean
+  s_df207f4cbeea95::t_f76d6f2bdbd3ce 1-69
+GraphPuzzles/Graph/Bridgeless.lean
+  s_df207f4cbeea95::t_da21bd36b17fc9 1-21
+GraphPuzzles/Graph/LoopMultigraph.lean
+  s_df207f4cbeea95::t_969027c4355070 1-331
+GraphPuzzles/Graph/Model.lean
+  s_df207f4cbeea95::t_40ab85fd6b4d90 1-120
+GraphPuzzles/Graph/Petersen.lean
+  s_df207f4cbeea95::t_cf039e73fa7eb6 1-17
+GraphPuzzles/SixFlow/Basic.lean
+  s_df207f4cbeea95::t_ad7c00428f2b29 1-199
+GraphPuzzles/SixFlow/Closure.lean
+  s_df207f4cbeea95::t_0989493e28277e 1-220
+GraphPuzzles/SixFlow/Cuts.lean
+  s_df207f4cbeea95::t_0d46398ec7dcec 1-192
+GraphPuzzles/SixFlow/Hoffman.lean
+  s_df207f4cbeea95::t_1e90c9ba49c456 1-234
+GraphPuzzles/SixFlow/Seymour.lean
+  s_df207f4cbeea95::t_7f8f3907290cdb 1-314
+GraphPuzzles/SixFlow/SeymourLemma.lean
+  s_df207f4cbeea95::t_58c174706edab8 1-527
+GraphPuzzles/SixFlow/Thomassen.lean
+  s_df207f4cbeea95::t_c5684f3b8116fd 1-74
+GraphPuzzles/SixFlow/Tutte.lean
+  s_df207f4cbeea95::t_dfebb934a03df6 1-172
+GraphPuzzles/UnitFlows/Basic.lean
+  s_df207f4cbeea95::t_b88b5827912c7c 1-42
+GraphPuzzles/UnitFlows/Boundary.lean
+  s_df207f4cbeea95::t_36a70fdcf2bde4 1-256
+GraphPuzzles/UnitFlows/Bounds.lean
+  s_df207f4cbeea95::t_7411c9c6811537 1-49
+GraphPuzzles/UnitFlows/Chains.lean
+  s_df207f4cbeea95::t_cee801964acb0c 1-189
+GraphPuzzles/UnitFlows/Cob.lean
+  s_df207f4cbeea95::t_f8e9a9fedd5b9a 1-78
+GraphPuzzles/UnitFlows/Cochain.lean
+  s_df207f4cbeea95::t_2b79c5d85bb703 1-310
+GraphPuzzles/UnitFlows/Collar.lean
+  s_df207f4cbeea95::t_59120304c94c11 1-40
+GraphPuzzles/UnitFlows/Compactness.lean
+  s_df207f4cbeea95::t_e950f98941067b 1-124
+GraphPuzzles/UnitFlows/Config.lean
+  s_df207f4cbeea95::t_f8164b5c521862 1-58
+GraphPuzzles/UnitFlows/CyclicZero.lean
+  s_df207f4cbeea95::t_af61dd9a4931f3 1-65
+GraphPuzzles/UnitFlows/Existence.lean
+  s_df207f4cbeea95::t_7632261211fb84 1-42
+GraphPuzzles/UnitFlows/Extension.lean
+  s_df207f4cbeea95::t_150134bffac134 1-120
+GraphPuzzles/UnitFlows/Extract.lean
+  s_df207f4cbeea95::t_b64201a56cc09d 1-68
+GraphPuzzles/UnitFlows/Fine.lean
+  s_df207f4cbeea95::t_fa9bad7c0fd410 1-47
+GraphPuzzles/UnitFlows/Fixed.lean
+  s_df207f4cbeea95::t_84165f8d69d9da 1-57
+GraphPuzzles/UnitFlows/Frame.lean
+  s_df207f4cbeea95::t_b7e4787bac12f2 1-152
+GraphPuzzles/UnitFlows/Gauge.lean
+  s_df207f4cbeea95::t_b3f9759205391f 1-75
+GraphPuzzles/UnitFlows/Geometry.lean
+  s_df207f4cbeea95::t_fc872d97a31e6b 1-223
+GraphPuzzles/UnitFlows/Graph.lean
+  s_df207f4cbeea95::t_b963c6cda718f7 1-104
+GraphPuzzles/UnitFlows/Homotopy.lean
+  s_df207f4cbeea95::t_287317328d542d 1-88
+GraphPuzzles/UnitFlows/Labels.lean
+  s_df207f4cbeea95::t_5492d52012caa2 1-453
+GraphPuzzles/UnitFlows/Numbered.lean
+  s_df207f4cbeea95::t_32d41e2454337c 1-47
+GraphPuzzles/UnitFlows/Obstruction.lean
+  s_df207f4cbeea95::t_5907bc518cce35 1-99
+GraphPuzzles/UnitFlows/Polygon.lean
+  s_df207f4cbeea95::t_2b8e19b0b2eda7 1-102
+GraphPuzzles/UnitFlows/README.md
+  s_df207f4cbeea95::t_47566fb5aa291e 1-129
+GraphPuzzles/UnitFlows/Roots.lean
+  s_df207f4cbeea95::t_f15eebd079aec1 1-81
+GraphPuzzles/UnitFlows/Space.lean
+  s_df207f4cbeea95::t_a448502c735831 1-34
+GraphPuzzles/UnitFlows/Spokes.lean
+  s_df207f4cbeea95::t_7480e227800cab 1-59
+GraphPuzzles/UnitFlows/Square.lean
+  s_df207f4cbeea95::t_19291c4bec8e09 1-173
+GraphPuzzles/UnitFlows/Subdivision.lean
+  s_df207f4cbeea95::t_0b66cdf99629aa 1-311
+GraphPuzzles/UnitFlows/Target.lean
+  s_df207f4cbeea95::t_a723a617db75c3 1-22
+GraphPuzzles/UnitFlows/Test.lean
+  s_df207f4cbeea95::t_29f3714c90d1e1 1-66
+GraphPuzzles/VectorFlows/Basic.lean
+  s_df207f4cbeea95::t_3467f24e33305e 1-51
+GraphPuzzles/VectorFlows/Brass.lean
+  s_df207f4cbeea95::t_80705421efb699 1-163
+GraphPuzzles/VectorFlows/BrassGeometry.lean
+  s_df207f4cbeea95::t_cfc12b1c5608ac 1-204
+GraphPuzzles/VectorFlows/BrassHexagon.lean
+  s_df207f4cbeea95::t_98e00f5aed7e3f 1-97
+GraphPuzzles/VectorFlows/Card.lean
+  s_df207f4cbeea95::t_65afba3d348fc9 1-176
+GraphPuzzles/VectorFlows/CardGrid.lean
+  s_df207f4cbeea95::t_5a74c506d8ef72 1-84
+GraphPuzzles/VectorFlows/CardPlane.lean
+  s_df207f4cbeea95::t_87df49371a3224 1-67
+GraphPuzzles/VectorFlows/Cheby.lean
+  s_df207f4cbeea95::t_91a4e11fa2046d 1-37
+GraphPuzzles/VectorFlows/ChebyBinary.lean
+  s_df207f4cbeea95::t_89017e5e54d993 1-111
+GraphPuzzles/VectorFlows/ChebyRound.lean
+  s_df207f4cbeea95::t_aaf3a4504dfec1 1-111
+GraphPuzzles/VectorFlows/Circular.lean
+  s_df207f4cbeea95::t_cf73255ddb7e59 1-159
+GraphPuzzles/VectorFlows/CircularDrawing.lean
+  s_df207f4cbeea95::t_cbf043afcc6ee8 1-138
+GraphPuzzles/VectorFlows/CircularGap.lean
+  s_df207f4cbeea95::t_89b250b8f42d50 1-135
+GraphPuzzles/VectorFlows/Cubic.lean
+  s_df207f4cbeea95::t_51a01f0c5f9868 1-89
+GraphPuzzles/VectorFlows/FourCover.lean
+  s_df207f4cbeea95::t_7f645c53cfd562 1-88
+GraphPuzzles/VectorFlows/FourCoverCore.lean
+  s_df207f4cbeea95::t_f0ea1dc098594b 1-115
+GraphPuzzles/VectorFlows/Incidence.lean
+  s_df207f4cbeea95::t_66e6781cf5f832 1-28
+GraphPuzzles/VectorFlows/Petersen.lean
+  s_df207f4cbeea95::t_d8a170f9fc29b1 1-57
+GraphPuzzles/VectorFlows/Petty.lean
+  s_df207f4cbeea95::t_98cc7077dc287a 1-260
+GraphPuzzles/VectorFlows/Plane.lean
+  s_df207f4cbeea95::t_1598375a5350e4 1-70
+GraphPuzzles/VectorFlows/Span.lean
+  s_df207f4cbeea95::t_bd47616519c5d6 1-82
+GraphPuzzles/VectorFlows/Strict.lean
+  s_df207f4cbeea95::t_55f5b8d757dc28 1-125
+GraphPuzzles/VectorFlows/StrictGeometry.lean
+  s_df207f4cbeea95::t_bf9101912684fc 1-197
+GraphPuzzles/VectorFlows/Uniform.lean
+  s_df207f4cbeea95::t_c7bedeb19d22f0 1-223
+LICENSE
+  s_df207f4cbeea95::t_1cf80b8055690b 1-201
+README.md
+  s_df207f4cbeea95::t_10c64476e762a7 1-55
+Solution.lean
+  s_df207f4cbeea95::t_6db26160d23d78 1-92
+checks/Axioms.lean
+  s_df207f4cbeea95::t_c15808bd617588 1-63
+checks/compare.sh
+  s_df207f4cbeea95::t_b131931c8fbd51 1-21
+checks/sources.py
+  s_df207f4cbeea95::t_1273521e121493 1-36
+comparator.json
+  s_df207f4cbeea95::t_a57d114c743e4f 1-21
+formalization.yaml
+  s_df207f4cbeea95::t_0caaca22dfc9fa 1-74
+lake-manifest.json
+  s_df207f4cbeea95::t_b59fab6c9e7e75 1-117
+lakefile.toml
+  s_df207f4cbeea95::t_2e5b0b6989b42c 1-19
+lean-toolchain
+  s_df207f4cbeea95::t_d004bde609983f 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "001dc426817fbd6bceb2461fe3d0f91968ee0c8a",
+  "prompts": {},
+  "sessions": {
+    "s_c6b7729232ef33": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c6b5-d258-7610-97a8-6636bb120a98",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gexahedron <3427698+gexahedron@users.noreply.github.com>"
+    },
+    "s_df207f4cbeea95": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c71a-8c57-71b1-9d1c-8995e7c40e77",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gexahedron <3427698+gexahedron@users.noreply.github.com>"
+    }
+  }
+}
