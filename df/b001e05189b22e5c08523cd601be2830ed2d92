@@ -1,0 +1,21 @@
+README.md
+  s_df207f4cbeea95::t_f7470dbf15a184 58
+formalization.yaml
+  s_df207f4cbeea95::t_84ddbba5a34217 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dfb001e05189b22e5c08523cd601be2830ed2d92",
+  "prompts": {},
+  "sessions": {
+    "s_df207f4cbeea95": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c71a-8c57-71b1-9d1c-8995e7c40e77",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gexahedron <3427698+gexahedron@users.noreply.github.com>"
+    }
+  }
+}
