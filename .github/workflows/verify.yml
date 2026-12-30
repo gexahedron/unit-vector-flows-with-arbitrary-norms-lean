@@ -1,0 +1,33 @@
+name: Verify Lean proofs and compare statements
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check source layout
+        run: python3 checks/sources.py
+      - uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64
+        with:
+          build: false
+      - name: Install Bubblewrap on the disposable runner
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - name: Run Comparator with Lean, NanoDa and con-ron
+        run: bash checks/compare.sh
+      - name: Check the exact axiom lists
+        run: |
+          lake --wfail build Solution
+          lake env lean checks/Axioms.lean

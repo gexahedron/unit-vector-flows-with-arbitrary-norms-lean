@@ -1,0 +1,74 @@
+version: "v0.4"
+project:
+  name: "Vector Flows with Arbitrary Norms"
+  description: >-
+    A bridgeless graph has a flow with all norms in [1, 2] in every real
+    normed space of finite dimension at least two. The formalization classifies
+    unit flows on cubic graphs in normed planes and on graphs of maximum
+    degree four in strictly convex planes. It proves the ten-vertex circular
+    flow counterexample and the minimum of eight or twelve unit vectors
+    for the class of graphs with nowhere-zero four-flows. In every norm
+    on real three-space the Petersen graph admits a unit flow whose five
+    spokes span a plane.
+  authors: ["Nikolay Ulyanov"]
+  responsible_maintainers: ["Nikolay Ulyanov"]
+  license: Apache-2.0
+classification:
+  arxiv: [math.CO, math.MG]
+  msc2020: [05C21, 05C15, 46B20, 52A21]
+sources:
+  - title: "Vector Flows with Arbitrary Norms"
+    type: manuscript
+    location: "Version 4, Sections 2–5. Theorem 2.1, Proposition 3.1, Theorem 3.2, Corollary 3.4, Theorem 3.5, Corollary 3.6, Theorem 4.3, Corollary 4.4 and Theorem 5.1."
+    relationship: formalizes
+    note: >-
+      The comparison states the finite-graph results. The source is an
+      unpublished manuscript. The README describes each compared statement.
+related_formalizations:
+  - id: "https://github.com/gexahedron/graph-puzzles-lean/tree/a0fe8138724fb398b312110ec98941b4f9c9bf98/GraphPuzzles/SixFlow"
+    relationship: builds-on
+    note: >-
+      The graph model, integral circulations, Tutte lifting, Seymour
+      six-flow proof and Thomassen decomposition are included here.
+      The translation to a separate graph library is omitted.
+  - id: "GraphPuzzles.UnitFlows, local Lean development of Unit vector flows on the Petersen graph"
+    relationship: adapts
+    note: >-
+      The previous proof supplied a containing plane for the spoke values.
+      The current development proves that their span has dimension exactly two.
+      The full cyclic proof is included in this repository.
+status:
+  scope: >-
+    Ten statements cover the main results of Sections 2–5. The two
+    statements for Corollary 3.6 give the graph and its positive gap
+    in every finite p-norm with p greater than one. The infinite graph
+    discussion and open questions are outside this scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: ["GPT-6"]
+      framework: OpenAI Codex
+      tool_setup: >-
+        Codex agents wrote Lean proofs and comparison files, extracted the
+        required modules of an existing development and ran Lean checks.
+  notes: >-
+    Nikolay Ulyanov supplied the manuscript and the earlier Lean development
+    and directed the scope and choice of proof. The model provenance of
+    every earlier module is not known.
+fidelity:
+  divergences: >-
+    The graph model includes loops and empty graphs. Signs encode changes
+    of orientation. Feasibility statements give the bounds on the flow
+    numbers. The proof of the planar colouring uses the unit hexagons at
+    exceptional directions directly. The Petersen proof retains the norm
+    deformation, cyclic symmetry and compactness argument, using a count
+    of oriented edges modulo five in place of the Brouwer degree calculation.
+    No auxiliary theorem on Brouwer degree is assumed.
+review:
+  status: agent-reviewed
+  notes: >-
+    The comparison file uses only Mathlib imports. The axiom tests cover
+    every target. No independent human review of the formal proofs is claimed.
