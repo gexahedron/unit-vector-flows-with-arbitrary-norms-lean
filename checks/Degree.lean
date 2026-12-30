@@ -1,6 +1,6 @@
 module
 
-import GraphPuzzles.Degree
+import VectorFlows.Degree
 
 /--
 info: 'BrouwerDegree.Admissible.degree_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

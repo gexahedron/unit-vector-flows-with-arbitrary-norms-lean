@@ -25,13 +25,13 @@ sources:
       The comparison states the finite-graph results. The source is an
       unpublished manuscript. The README describes each compared statement.
 related_formalizations:
-  - id: "https://github.com/gexahedron/graph-puzzles-lean/tree/a0fe8138724fb398b312110ec98941b4f9c9bf98/GraphPuzzles/SixFlow"
+  - id: "https://github.com/gexahedron/graph-puzzles-lean/tree/a0fe8138724fb398b312110ec98941b4f9c9bf98"
     relationship: builds-on
     note: >-
       The graph model, integral circulations, Tutte lifting, Seymour
       six-flow proof and Thomassen decomposition are included here.
       The translation to a separate graph library is omitted.
-  - id: "GraphPuzzles.UnitFlows"
+  - id: "VectorFlows.UnitFlows"
     relationship: adapts
     note: >-
       The previous proof supplied a containing plane for the spoke values.

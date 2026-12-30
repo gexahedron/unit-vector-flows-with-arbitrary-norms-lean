@@ -2,16 +2,16 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "GraphPuzzles.VectorFlows.Palomar.theorem_2_1",
-    "GraphPuzzles.VectorFlows.Palomar.proposition_3_1",
-    "GraphPuzzles.VectorFlows.Palomar.theorem_3_2",
-    "GraphPuzzles.VectorFlows.Palomar.corollary_3_4",
-    "GraphPuzzles.VectorFlows.Palomar.theorem_3_5",
-    "GraphPuzzles.VectorFlows.Palomar.corollary_3_6",
-    "GraphPuzzles.VectorFlows.Palomar.corollary_3_6_lp",
-    "GraphPuzzles.VectorFlows.Palomar.theorem_4_3",
-    "GraphPuzzles.VectorFlows.Palomar.corollary_4_4",
-    "GraphPuzzles.VectorFlows.Palomar.theorem_5_1"
+    "VectorFlows.Palomar.theorem_2_1",
+    "VectorFlows.Palomar.proposition_3_1",
+    "VectorFlows.Palomar.theorem_3_2",
+    "VectorFlows.Palomar.corollary_3_4",
+    "VectorFlows.Palomar.theorem_3_5",
+    "VectorFlows.Palomar.corollary_3_6",
+    "VectorFlows.Palomar.corollary_3_6_lp",
+    "VectorFlows.Palomar.theorem_4_3",
+    "VectorFlows.Palomar.corollary_4_4",
+    "VectorFlows.Palomar.theorem_5_1"
   ],
   "permitted_axioms": [
     "propext",

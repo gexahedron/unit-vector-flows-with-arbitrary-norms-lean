@@ -21,7 +21,7 @@ The last statement uses three rows of five directed edges on the Petersen graph.
 
 @[expose] public section
 
-namespace GraphPuzzles
+namespace VectorFlows
 
 structure LoopMultigraph (V E : Type*) [Fintype V] [Fintype E] where
   endAt : E → Fin 2 → V
@@ -68,8 +68,6 @@ def div {A : Type*} [AddCommGroup A] (f : E → A) (v : V) : A :=
 def IsFlow {A : Type*} [AddCommGroup A] (f : E → A) : Prop := ∀ v, div G f v = 0
 
 end SixFlow
-
-namespace VectorFlows
 
 open SixFlow
 
@@ -138,9 +136,8 @@ def HasCircularFlow {V E : Type*} [Fintype V] [Fintype E] [DecidableEq V]
   2 ≤ r ∧ ∃ f : E → ℝ, IsFlow G f ∧ ∀ e, 1 ≤ |f e| ∧ |f e| ≤ r - 1
 
 end VectorFlows
-end GraphPuzzles
 
-namespace GraphPuzzles.VectorFlows.Palomar
+namespace VectorFlows.Palomar
 
 open SixFlow
 open scoped ENat Classical
@@ -222,4 +219,4 @@ theorem theorem_5_1 (N : Seminorm ℝ (EuclideanSpace ℝ (Fin 3)))
       Module.finrank ℝ (Submodule.span ℝ (Set.range C)) = 2 := by
   sorry
 
-end GraphPuzzles.VectorFlows.Palomar
+end VectorFlows.Palomar

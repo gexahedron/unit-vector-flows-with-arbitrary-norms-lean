@@ -1,10 +1,10 @@
 module
 
-public import GraphPuzzles
+public import VectorFlows
 
 @[expose] public section
 
-namespace GraphPuzzles.VectorFlows.Palomar
+namespace VectorFlows.Palomar
 
 open SixFlow
 open scoped ENat Classical
@@ -89,4 +89,4 @@ theorem theorem_5_1 (N : Seminorm ℝ (EuclideanSpace ℝ (Fin 3)))
       Module.finrank ℝ (Submodule.span ℝ (Set.range C)) = 2 := by
   exact petersen_spokes N hN
 
-end GraphPuzzles.VectorFlows.Palomar
+end VectorFlows.Palomar

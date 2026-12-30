@@ -19,7 +19,7 @@ print(json.dumps(config))
 PY
 # Only download the transitive closure of the Mathlib imports used here.
 mapfile -t imports < <(awk '/^(public )?import Mathlib[.]/ {print $NF}' \
-  Challenge.lean Solution.lean GraphPuzzles/*/*.lean | sort -u)
+  Challenge.lean Solution.lean VectorFlows.lean VectorFlows/*.lean VectorFlows/*/*.lean | sort -u)
 test "${#imports[@]}" -gt 0
 lake exe cache get "${imports[@]}"
 lake comparator --config "$config"
