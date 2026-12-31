@@ -1,5 +1,9 @@
 # Vector Flows with Arbitrary Norms
 
+The authors used OpenAI's ChatGPT and Anthropic's Claude for language editing, literature searches, and the exploration of examples and
+proofs. 
+In particular, ChatGPT also assisted in finding the ten-vertex counterexample, formulating the sharp bound for sets of unit vectors, and checking computations.
+
 This Lean 4.37.1 project formalises the main results of the manuscript *Vector Flows with Arbitrary Norms*. The [Challenge](Challenge.lean) gives the statements using only Mathlib. The [Solution](Solution.lean) proves the same ten declarations from the [library](VectorFlows.lean).
 
 A flow assigns a vector to each directed edge so that at every vertex the sum of incoming values equals the sum of outgoing values. A **unit flow** has all its values on the unit sphere of the chosen norm. The graph model allows parallel edges and counts each end of an edge separately. Reversing an edge negates its value. This lets us keep a fixed orientation throughout.
